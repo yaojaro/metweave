@@ -33,16 +33,16 @@
     "gen:grid": "node scripts/gen-grid.mjs"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
-    "happy-dom": "^21.0.3",
-    "knip": "^6.42.0",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.88.0",
-    "oxlint-tsgolint": "^7.0.2004",
+    "@arethetypeswrong/cli": "^0.18.6",
+    "happy-dom": "^21.0.4",
+    "knip": "^6.56.2",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "publint": "^0.3.25",
-    "tsdown": "^0.23.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "tsdown": "^0.23.10",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20"
